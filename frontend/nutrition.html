@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Nutrition Management</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<h2 class="mb-4">Nutrition Management</h2>
+
+<form id="nutritionForm">
+
+<div class="row">
+
+<div class="col-md-3">
+
+<label>Meal Type</label>
+
+<select id="mealType" class="form-select">
+
+<option>Breakfast</option>
+<option>Lunch</option>
+<option>Dinner</option>
+<option>Snack</option>
+
+</select>
+
+</div>
+
+<div class="col-md-3">
+
+<label>Food Name</label>
+
+<input
+type="text"
+id="foodName"
+class="form-control"
+required>
+
+</div>
+
+<div class="col-md-2">
+
+<label>Calories</label>
+
+<input
+type="number"
+id="calories"
+class="form-control"
+required>
+
+</div>
+
+<div class="col-md-2">
+
+<label>Protein (g)</label>
+
+<input
+type="number"
+id="protein"
+class="form-control"
+required>
+
+</div>
+
+<div class="col-md-2 d-flex align-items-end">
+
+<button class="btn btn-success w-100">
+
+Save Meal
+
+</button>
+
+</div>
+
+</div>
+
+</form>
+
+<hr>
+
+<table class="table table-bordered">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Meal</th>
+<th>Food</th>
+<th>Calories</th>
+<th>Protein</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="nutritionTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="js/nutrition.js"></script>
+
+</body>
+
+</html>
